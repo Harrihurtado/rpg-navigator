@@ -1,0 +1,32 @@
+[
+  {
+    "id": "entrada",
+    "nombre": "Entrada de la Cueva",
+    "descripcion": "Un arco de piedra antigua cubierto de musgo te da la bienvenida. El aire es gélido y huele a tierra mojada. La oscuridad al norte te llama.",
+    "direcciones": { "norte": "pasillo", "sur": null, "este": null, "oeste": null }
+  },
+  {
+    "id": "pasillo",
+    "nombre": "Pasillo de las Sombras",
+    "descripcion": "Antorchas que parpadean proyectan sombras danzantes en las paredes. Un eco lejano resuena entre la piedra. Hay puertas en todas direcciones.",
+    "direcciones": { "norte": "trono", "sur": "entrada", "este": "biblioteca", "oeste": "celda" }
+  },
+  {
+    "id": "biblioteca",
+    "nombre": "Gran Biblioteca",
+    "descripcion": "Miles de libros polvorientos cubren cada pared desde el suelo hasta el techo. Algunos títulos están escritos en idiomas olvidados.",
+    "direcciones": { "norte": null, "sur": null, "este": null, "oeste": "pasillo" }
+  },
+  {
+    "id": "celda",
+    "nombre": "Celda Olvidada",
+    "descripcion": "Una habitación pequeña y húmeda. Las marcas en las paredes parecen ser una cuenta regresiva que alguien nunca terminó.",
+    "direcciones": { "norte": null, "sur": null, "este": "pasillo", "oeste": null }
+  },
+  {
+    "id": "trono",
+    "nombre": "Salón del Trono",
+    "descripcion": "Un salón majestuoso y aterrador. Un trono tallado en hueso preside la estancia vacía. Algo aquí estuvo vivo hace mucho tiempo.",
+    "direcciones": { "norte": null, "sur": "pasillo", "este": null, "oeste": null }
+  }
+]

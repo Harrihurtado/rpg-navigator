@@ -1,10 +1,16 @@
-import { reactRouter } from "@react-router/dev/vite";
-import tailwindcss from "@tailwindcss/vite";
-import { defineConfig } from "vite";
+import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
+import { reactRouter } from '@react-router/dev/vite'
+import path from 'path/win32'
 
 export default defineConfig({
-  plugins: [tailwindcss(), reactRouter()],
+  plugins: [
+    reactRouter(),
+    tailwindcss(),
+  ],
   resolve: {
-    tsconfigPaths: true,
+    alias: {
+      '~': path.resolve(__dirname, './app'),
+    },
   },
-});
+})
